@@ -26,6 +26,8 @@ ________________________________________________________________________________
 
 5. If all else fails, ***REPORT THE ISSUE***, do not complain about crashes and just *not say anything* literally nothing can be done if I don't get logs or reports.
 
+5a. If you install Retooled it will likely work a lot better, so keep that in mind to.
+
 ### Alright End of PSA
 
 _______________________________________________________________________________________________________________________________________________________________________________________________________________________
