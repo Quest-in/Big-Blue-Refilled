@@ -25,3 +25,4 @@ suggests:
   - name: MiddleKingdomAerospace
 supports:
   - name: RealismOverhaul
+  - name: RealSolarSystem
